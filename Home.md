@@ -15,7 +15,7 @@
 
 ## Example Scenario Overview
 
-Explore how our system supports comprehensive analysis of multi-robot behavior, from raw event logs to detailed process insights.
+Explore how our system supports analysis of multi-robot missions, from event logs to process insights.
 
 ---
 
