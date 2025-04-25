@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td>
-      <img src="static/images/robotrace.png" alt="RoboTraceLogo" width="200"/>
+      <img src="static/imgs/robotrace.png" alt="RoboTraceLogo" width="200"/>
     </td>
     <td>
       RoboTrace is a graphical interface to handle robotic system data and analyze them with process mining techniques. This repository contains the tool for performing the process mining-based analysis to discover robots behavior via a DFG enhanced with contextual perspectives.
