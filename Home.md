@@ -33,7 +33,7 @@ Use the intuitive sidebar to filter logs by resource name and/or case identifier
 
 ---
 
-## 🔄 Discovering the Directly-Follows Graph (DFG)
+### 🔄 Step 3: Discovering the Directly-Follows Graph (DFG)
 
 Visualize the behavior of the mission using a DFG. You can highlight incoming and outgoing edges to better understand process flows.
 
@@ -45,7 +45,7 @@ Visualize the behavior of the mission using a DFG. You can highlight incoming an
 
 ---
 
-## 💡 Process Enhancement Perspectives
+### 💡 Step 4: Process Enhancement Perspectives
 
 Enhance your analysis with visual analytics of three contextual perspectives:  
 - **Spatial** – View robots spatial occupancy  
